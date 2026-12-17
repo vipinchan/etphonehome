@@ -1,0 +1,33 @@
+PASS Kotlin: 13 wire vectors, one-byte reads, concatenation, invalid and truncated, 4 handshakes, token and network constraints
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=BlueTether local test build, O=Independent POC
+Signer #1 certificate SHA-256 digest: 542b8de7422ad079b0715978e926419b83c1e9ea747cf0fc75c2bcec293c1723
+Signer #1 certificate SHA-1 digest: bae7e5ab34318c8b9e2126db60e684dbba07efc7
+Signer #1 certificate MD5 digest: fab94fa86636fd395e602ab2e9d1c56b
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 91c42674c7a85a0d4a91625d3daa31dbd7203d3cdb94c15159a074bfa9792e87
+Signer #1 public key SHA-1 digest: f88835e649afb018dd6b0eb93a68781f295223b8
+Signer #1 public key MD5 digest: 3d4e7cd906f140bf0fd75dd52acc8c4a
+package: name='dev.bluetether.poc' versionCode='1' versionName='0.1.0-poc' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+minSdkVersion:'31'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.BLUETOOTH_CONNECT'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+application: label='BlueTether POC' icon=''
+launchable-activity: name='dev.bluetether.poc.MainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature: name='android.hardware.bluetooth'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'

@@ -1,0 +1,6 @@
+out/
+target/
+**/*.keystore
+**/*.p12
+**/*.jks
+*.idsig

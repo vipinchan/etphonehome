@@ -1,0 +1,4 @@
+#!/bin/bash
+args=()
+for a in "$@"; do case "$a" in --target=arm64-apple-macosx*|-mmacosx-version-min=*|-gfull) ;; *) args+=("$a");; esac; done
+exec zig cc -target aarch64-macos.15.0 -fno-sanitize=all "${args[@]}"

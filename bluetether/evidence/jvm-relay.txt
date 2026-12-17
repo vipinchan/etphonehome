@@ -1,0 +1,17 @@
+JUnit version 4.13.2
+.ts=2026-12-17T05:56:26Z tag=Relay level=INFO msg="Filter now blocks 10.0.0.1:41610 -> 127.0.0.1:35183: resetting the connection"
+...........ts=2026-12-17T05:56:36Z tag=Relay level=DEBUG msg="Connect to 10.0.0.1:43750 -> 127.0.0.1:36029 failed: Connection refused (connect failed)"
+.ts=2026-12-17T05:56:42Z tag=Relay level=DEBUG msg="Desktop stopped answering window probes on 10.0.0.1:58916 -> 127.0.0.1:35617; resetting"
+.......ts=2026-12-17T05:56:51Z tag=Relay level=DEBUG msg="Desktop stopped acknowledging 10.0.0.1:47557 -> 127.0.0.1:45903; resetting"
+....ts=2026-12-17T05:56:53Z tag=Relay level=WARN msg="Cannot open socket for 10.0.0.1:41000 -> 1.0.0.0:443: test: no real connection"
+ts=2026-12-17T05:56:53Z tag=Relay level=DEBUG msg="UDP socket for 10.0.0.1:5000 -> 1.0.0.0:53 failed: test: no real connection"
+ts=2026-12-17T05:56:53Z tag=Relay level=WARN msg="Cannot open socket for 10.0.0.1:41000 -> 126.255.255.255:443: test: no real connection"
+ts=2026-12-17T05:56:53Z tag=Relay level=DEBUG msg="UDP socket for 10.0.0.1:5000 -> 126.255.255.255:53 failed: test: no real connection"
+ts=2026-12-17T05:56:53Z tag=Relay level=WARN msg="Cannot open socket for 10.0.0.1:41000 -> 128.0.0.0:443: test: no real connection"
+ts=2026-12-17T05:56:53Z tag=Relay level=DEBUG msg="UDP socket for 10.0.0.1:5000 -> 128.0.0.0:53 failed: test: no real connection"
+ts=2026-12-17T05:56:53Z tag=Relay level=WARN msg="Cannot open socket for 10.0.0.1:41000 -> 192.0.2.1:443: test: no real connection"
+ts=2026-12-17T05:56:53Z tag=Relay level=DEBUG msg="UDP socket for 10.0.0.1:5000 -> 192.0.2.1:53 failed: test: no real connection"
+..................
+Time: 29.372
+
+OK (42 tests)

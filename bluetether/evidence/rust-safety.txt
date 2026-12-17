@@ -1,0 +1,14 @@
+   Compiling bluetether v0.1.0 (<PROJECT>/bluetether/mac)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.16s
+     Running tests/safety.rs (<BUILD>/target/debug/build/bluetether/cedf0b7984daea54/out/safety-cedf0b7984daea54)
+
+running 7 tests
+test forwarding_requires_explicit_phone_consent_and_no_active_vpn ... ok
+test only_one_public_test_host ... ok
+test packet_filter_scopes_both_directions ... ok
+test default_does_not_install_routes ... ok
+test reject_corruption_and_replay ... ok
+test refuse_routes_not_using_physical_default ... ok
+test wire_vectors ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

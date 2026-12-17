@@ -1,0 +1,14 @@
+   Compiling bluetether v0.1.0 (<PROJECT>/bluetether/mac)
+    Finished `release` profile [optimized] target(s) in 2.86s
+signing <PROJECT>/bluetether/out/pack.W4onWuHd/root/BlueTether.app in place
+signing bundle at <PROJECT>/bluetether/out/pack.W4onWuHd/root/BlueTether.app
+signing bundle at <PROJECT>/bluetether/out/pack.W4onWuHd/root/BlueTether.app into <PROJECT>/bluetether/out/pack.W4onWuHd/root/BlueTether.app
+signing Mach-O file Contents/Helpers/BlueTetherLink
+signing main executable Contents/MacOS/BlueTether
+BlueTether arm64, ad-hoc, 213 code pages checked; SHA256 b689b5919f1849bb78306599d432432772fb03dd32c01b8532ca35f33e78a39a
+BlueTetherLink arm64, ad-hoc, 174 code pages checked; SHA256 063d19558ee68e1aa69ec379c22c1f639e7c3e911e7cb442eb0d169a45206eee
+PASS offline CodeDirectory and resource integrity only. No Apple trust, launch or notarization test.
+built <PROJECT>/bluetether/out/BlueTether-Mac-arm64-0.1.pkg: dev.bluetether.poc.installer 0.1.0, 12 files, 1959 KB installed
+extracted payload into <PROJECT>/bluetether/out/pack.W4onWuHd/extracted: 5 files, 7 directories, 0 symlinks
+Test .pkg (no Developer ID, not notarized): <PROJECT>/bluetether/out/BlueTether-Mac-arm64-0.1.pkg
+Probe application: <PROJECT>/bluetether/out/pack.W4onWuHd/root/BlueTether.app

@@ -1,0 +1,10 @@
+export BT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PATH="$BT/toolchain/bin:$BT/tools/ziglang:$BT/dep/apple-codesign-0.29.0-x86_64-unknown-linux-musl:$PATH"
+export CARGO_HOME="$BT/cargo" CARGO_TARGET_DIR="$BT/target"
+export CARGO_NET_RETRY=3 CARGO_HTTP_TIMEOUT=60 CARGO_HTTP_LOW_SPEED_LIMIT=1 CARGO_HTTP_MULTIPLEXING=false
+export ZIG_LOCAL_CACHE_DIR="$BT/localcache" ZIG_GLOBAL_CACHE_DIR="$BT/globalcache" MACOSX_DEPLOYMENT_TARGET=15.0
+export ANDROID_HOME="$BT/sdk" BT_BUILD_TOOLS="$BT/sdk/build-tools/android-16" KT_LIB="$BT/kotlin"
+export CC_aarch64_apple_darwin="$BT/cc-apple" AR_aarch64_apple_darwin="$BT/ar-apple" CARGO_TARGET_AARCH64_APPLE_DARWIN_LINKER="$BT/link-apple"
+export BT_CROSS=1 SDKROOT="$BT/sysroot"
+export LD_LIBRARY_PATH="$BT/toolchain/lib:${LD_LIBRARY_PATH:-}"
+export PATH="$BT/dep:$PATH"

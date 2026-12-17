@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>CFBundleName</key><string>BlueTether</string>
+<key>CFBundleDisplayName</key><string>BlueTether POC</string>
+<key>CFBundleIdentifier</key><string>dev.bluetether.poc</string>
+<key>CFBundleExecutable</key><string>BlueTether</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>通过经典蓝牙连接您选择的已配对手机，验证 BlueTether 服务及网络通道。</string>
+<key>NSBluetoothPeripheralUsageDescription</key><string>使用已配对手机的 BlueTether RFCOMM 服务。</string>
+<key>NSHumanReadableCopyright</key><string>Includes MIT-licensed ET Phone Home code © 2025 ET Phone Home Contributors.</string>
+</dict>
+</plist>
